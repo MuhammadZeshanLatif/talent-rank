@@ -1,0 +1,93 @@
+.section.personality-section {
+  position: relative;
+  z-index: -1;
+  padding-bottom: 0px;
+  .types-grid.personality-right-grid {
+      .types-col.types-col-right {
+          top: 100px;
+          .type-card:nth-child(1) {
+              .type-footer {
+                  .type-pct{
+                      background: #EFF6FF;
+                 }
+             }
+         }
+         .type-card:nth-child(2) {
+          .type-footer {
+             display: none;
+         }
+      }
+     }
+      .types-col {
+          max-width: 539px;
+          position: relative;
+          top: 46px;
+          .type-card:nth-child(2) {
+              .type-footer {
+                  transform: translateY(45px);
+                  .type-pct{
+                      background: #F0FDF4;
+                 }
+             }
+         }
+          .type-card:nth-child(1) {
+              .type-footer {
+                  .type-pct{
+                      background: #FAF5FF;
+                 }
+             }
+         }
+          .type-card {
+              display: flex;
+              flex-direction: column;
+              min-height: 338px;
+              &:last-child {
+                  margin-top: auto;
+             }
+              .type-title {
+                  color: #101828;
+                  font-family: Inter, sans-serif;
+                  font-size: 20px;
+                  font-style: normal;
+                  font-weight: 700;
+                  line-height: 32px;
+                 /* 160% */
+             }
+              .type-subtitle {
+                  color: #90a1b9;
+                  font-family: Inter, sans-serif;
+                  font-size: 14px;
+                  font-style: normal;
+                  font-weight: 600;
+                  line-height: 20px;
+                 /* 142.857% */
+             }
+              p.type-desc {
+                  color: #4a5565;
+                  font-family: Inter, sans-serif;
+                  font-size: 16px;
+                  font-style: normal;
+                  font-weight: 400;
+                  line-height: 26px;
+             }
+              .type-footer {
+                  transform: translateY(70px);
+                  .type-pct{
+                      display: inline-flex;
+                      padding: 8px 6.578px 12px 12px;
+                      justify-content: flex-end;
+                      align-items: center;
+                      border-radius: 10px;
+                      color: #364153;
+                      font-family: Inter;
+                      font-size: 14px;
+                      font-style: normal;
+                      font-weight: 600;
+                      line-height: 20px;
+                     /* 142.857% */
+                 }
+             }
+         }
+     }
+ }
+}
